@@ -1,0 +1,75 @@
+{
+  "common": {
+    "siteName": "CareerBanao",
+    "tagline": "From Resume to First Salary — One Platform",
+    "getStarted": "Get Started",
+    "download": "Download",
+    "preview": "Preview",
+    "save": "Save",
+    "cancel": "Cancel",
+    "back": "Back",
+    "next": "Next",
+    "loading": "Loading...",
+    "error": "Something went wrong",
+    "free": "Free",
+    "login": "Login",
+    "logout": "Logout",
+    "signInWithGoogle": "Sign in with Google",
+    "dashboard": "Dashboard",
+    "comingSoon": "Coming Soon"
+  },
+  "nav": {
+    "home": "Home",
+    "resumeBuilder": "Resume Builder",
+    "coverLetter": "Cover Letter",
+    "invoiceGenerator": "Invoice Generator",
+    "certificateMaker": "Certificate Maker",
+    "salaryCalculator": "Salary Calculator",
+    "incomeTax": "Income Tax Calculator",
+    "rentAgreement": "Rent Agreement",
+    "tools": "All Tools",
+    "about": "About",
+    "contact": "Contact"
+  },
+  "home": {
+    "heroTitle": "From Resume to First Salary — All Tools You Need",
+    "heroSubtitle": "Build your resume, write cover letters, calculate salary, generate invoices — in Hindi & English. Free. No signup.",
+    "toolsTitle": "Our Tools",
+    "resumeCard": {
+      "title": "Resume Builder",
+      "description": "Create ATS-friendly resumes with professional templates. Available in Hindi & English.",
+      "badge": "Most Popular"
+    },
+    "coverLetterCard": {
+      "title": "Cover Letter Generator",
+      "description": "Write compelling cover letters that match your resume and job description."
+    },
+    "salaryCard": {
+      "title": "Salary Calculator India",
+      "description": "CTC to in-hand salary breakdown. See PF, tax, HRA, and all deductions clearly."
+    },
+    "invoiceCard": {
+      "title": "Invoice Generator",
+      "description": "Generate GST and non-GST invoices for your freelance work or business."
+    },
+    "certificateCard": {
+      "title": "Certificate Maker",
+      "description": "Create certificates in bulk. Upload names from CSV and download all at once."
+    },
+    "rentAgreementCard": {
+      "title": "Rent Agreement Generator",
+      "description": "Generate a legal rent agreement PDF. Fill the form, download, print, and sign."
+    },
+    "incomeTaxCard": {
+      "title": "Income Tax Calculator 2025",
+      "description": "Compare Old vs New tax regime. Know your exact tax liability in seconds."
+    }
+  },
+  "footer": {
+    "madeWith": "Made with love for India",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service",
+    "copyright": "© 2024 CareerBanao. All rights reserved.",
+    "tagline": "From resume to first salary to running your business — one platform."
+  }
+}
